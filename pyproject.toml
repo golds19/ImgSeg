@@ -1,0 +1,28 @@
+[project]
+name = "imageseg"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "albumentations>=2.0.8",
+    "matplotlib>=3.10.8",
+    "opencv-python>=4.13.0.92",
+    "pytorch-lightning>=2.6.1",
+    "scikit-learn>=1.8.0",
+    "segmentation-models-pytorch>=0.5.0",
+    "torch>=2.11.0",
+    "torchvision>=0.26.0",
+]
+
+[tool.uv.sources]
+segmentation-models-pytorch = { git = "https://github.com/qubvel/segmentation_models.pytorch" }
+
+[[tool.uv.index]]
+name = "pypi"
+url = "https://pypi.org/simple"
+default = true
+
+[[tool.uv.index]]
+name = "pytorch-cu121"
+url = "file:///C:/imageSeg/pytorch-cu121"
